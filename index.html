@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UZBEKISTAN TRAVEL — Buyuk Ipak Yo‘li Sayohatlari</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- ==================== HEADER / NAVBAR ==================== -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-earth-asia"></i>
+                <span>UZBEKISTAN <strong>TRAVEL</strong></span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" data-i18n="nav_home">Bosh sahifa</a></li>
+                    <li><a href="#destinations" class="nav-link" data-i18n="nav_destinations">Yo‘nalishlar</a></li>
+                    <li><a href="#landmarks" class="nav-link" data-i18n="nav_landmarks">Mashhur joylar</a></li>
+                    <li><a href="#gallery" class="nav-link" data-i18n="nav_gallery">Galereya</a></li>
+                    <li><a href="#about" class="nav-link" data-i18n="nav_about">Biz haqimizda</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Aloqa</a></li>
+                </ul>
+                <div class="nav-mobile-btn">
+                    <a href="#booking" class="btn btn-gold w-100" data-i18n="nav_book">Sayohatni bron qilish</a>
+                </div>
+            </nav>
+
+            <div class="nav-controls">
+                <!-- Til tanlash dropdown -->
+                <div class="lang-dropdown">
+                    <button class="control-btn" id="langBtn" aria-label="Tilni tanlash">
+                        <i class="fa-solid fa-globe"></i>
+                        <span id="currentLangLabel">UZ</span>
+                    </button>
+                    <div class="lang-dropdown-menu" id="langMenu">
+                        <div class="lang-option" data-lang="uz">🇺🇿 O‘zbekcha</div>
+                        <div class="lang-option" data-lang="ru">🇷🇺 Русский</div>
+                        <div class="lang-option" data-lang="en">🇬🇧 English</div>
+                    </div>
+                </div>
+
+                <!-- Tun / Kun rejim tugmasi -->
+                <button class="control-btn" id="themeToggleBtn" aria-label="Rejimni almashtirish">
+                    <i class="fa-solid fa-moon" id="themeIcon"></i>
+                </button>
+
+                <a href="#booking" class="btn btn-gold desktop-book-btn" data-i18n="nav_book">Bron qilish</a>
+
+                <button class="hamburger" id="hamburger" aria-label="Menyu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="images/hero-registan.jpg" alt="O'zbekiston Registon manzarasi" onerror="handleFallbackImg(this, 'UZBEKISTAN TRAVEL')">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <i class="fa-solid fa-star"></i> <span data-i18n="hero_badge">Buyuk Ipak Yo‘li Durdonasi</span>
+            </div>
+            <h1 data-i18n="hero_title">O‘zbekistonni biz bilan kashf eting!</h1>
+            <p data-i18n="hero_desc">Qadimiy Samarqand, afsonaviy Buxoro, tarixiy Xiva va betakror go‘zal maskanlarga unutilmas sayohatlarni hoziroq rejalashtiring.</p>
+            <div class="hero-btns">
+                <a href="#booking" class="btn btn-gold btn-lg" data-i18n="hero_btn1">Sayohatni boshlash</a>
+                <a href="#destinations" class="btn btn-outline-light btn-lg" data-i18n="hero_btn2">Yo‘nalishlarni ko‘rish</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SAYOHAT YO'NALISHLARI ==================== -->
+    <section class="section destinations" id="destinations">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="dest_tag">Eksklyuziv Marshrutlar</span>
+                <h2 data-i18n="dest_title">Sayohat Yo‘nalishlari</h2>
+                <p data-i18n="dest_subtitle">O‘zbekistonning eng mashhur 8 ta tarixiy shaharlariga o‘zingizga mos sayohatni tanlang.</p>
+            </div>
+
+            <div class="destinations-grid" id="destinationsGrid">
+                <!-- 1. Samarqand -->
+                <div class="destination-card">
+                    <div class="card-img">
+                        <img src="./samarqand.jpg" alt="">
+                        <img src="images/samarqand.jpg" alt="Samarqand" onerror="handleFallbackImg(this, 'Samarqand')">
+                        <span class="price-tag" data-i18n="price_samarkand">$180 dan</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="city_samarkand_title">Samarqand</h3>
+                        <p data-i18n="city_samarkand_desc">Registon maydoni, Go‘ri Amir maqbarasi va moviy gumbazlar shahri. Sharq sivilizatsiyasining buyuk markazi.</p>
+                        <div class="card-actions">
+                            <button class="btn btn-outline-dark btn-detail" data-city-id="samarqand" data-i18n="btn_details">Batafsil</button>
+                            <button class="btn btn-gold btn-book-city" data-city="Samarqand" data-i18n="btn_book">Bron</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Buxoro -->
+                <div class="destination-card">
+                    <div class="card-img">
+                        <img src="./buxoro.jpg" alt="">
+                        <img src="images/buxoro.jpg" alt="Buxoro" onerror="handleFallbackImg(this, 'Buxoro')">
+                        <span class="price-tag" data-i18n="price_bukhara">$170 dan</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="city_bukhara_title">Buxoro</h3>
+                        <p data-i18n="city_bukhara_desc">Qadimiy ko‘chalar, Labi Hovuz majmuasi va asrlar davomida saqlanib qolgan Sharqona muhit.</p>
+                        <div class="card-actions">
+                            <button class="btn btn-outline-dark btn-detail" data-city-id="buxoro" data-i18n="btn_details">Batafsil</button>
+                            <button class="btn btn-gold btn-book-city" data-city="Buxoro" data-i18n="btn_book">Bron</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Xiva -->
+                <div class="destination-card">
+                    <div class="card-img">
+                        <img src="./xivaa.jpg" alt="">
+                        <img src="images/xiva.jpg" alt="Xiva" onerror="handleFallbackImg(this, 'Xiva')">
+                        <span class="price-tag" data-i18n="price_khiva">$210 dan</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="city_khiva_title">Xiva</h3>
+                        <p data-i18n="city_khiva_desc">Ochiq osmon ostidagi muzey. Kalta Minor va Ichan Qal’aning sirli me’morchiligi.</p>
+                        <div class="card-actions">
+                            <button class="btn btn-outline-dark btn-detail" data-city-id="xiva" data-i18n="btn_details">Batafsil</button>
+                            <button class="btn btn-gold btn-book-city" data-city="Xiva" data-i18n="btn_book">Bron</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Toshkent -->
+                <div class="destination-card">
+                    <div class="card-img">
+                        <img src="./toshkent.jpg" alt="">
+                        <img src="images/toshkent.jpg" alt="Toshkent" onerror="handleFallbackImg(this, 'Toshkent')">
+                        <span class="price-tag" data-i18n="price_tashkent">$130 dan</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="city_tashkent_title">Toshkent</h3>
+                        <p data-i18n="city_tashkent_desc">Zamonaviy osmono‘par binolar, yashil xiyobonlar va qadimiy obidalar uyg‘unlashgan O‘zbekiston poytaxti.</p>
+                        <div class="card-actions">
+                            <button class="btn btn-outline-dark btn-detail" data-city-id="toshkent" data-i18n="btn_details">Batafsil</button>
+                            <button class="btn btn-gold btn-book-city" data-city="Toshkent" data-i18n="btn_book">Bron</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Shahrisabz -->
+                <div class="destination-card">
+                    <div class="card-img">
+                        <img src="./shahrisabz.jpg" alt="">
+                        <img src="images/shahrisabz.jpg" alt="Shahrisabz" onerror="handleFallbackImg(this, 'Shahrisabz')">
+                        <span class="price-tag" data-i18n="price_shakhrisabz">$150 dan</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="city_shakhrisabz_title">Shahrisabz</h3>
+                        <p data-i18n="city_shakhrisabz_desc">Amir Temur tavallud topgan muqaddas zamin va ulug‘vor Oqsaroy saroyi peshtoqlari.</p>
+                        <div class="card-actions">
+                            <button class="btn btn-outline-dark btn-detail" data-city-id="shahrisabz" data-i18n="btn_details">Batafsil</button>
+                            <button class="btn btn-gold btn-book-city" data-city="Shahrisabz" data-i18n="btn_book">Bron</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. Farg‘ona -->
+                <div class="destination-card">
+                    <div class="card-img">
+                        <img src="./fargona.jpg" alt="">
+                        <img src="images/fargona.jpg" alt="Farg'ona" onerror="handleFallbackImg(this, 'Farg‘ona')">
+                        <span class="price-tag" data-i18n="price_fergana">$140 dan</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="city_fergana_title">Farg‘ona</h3>
+                        <p data-i18n="city_fergana_desc">Usta hunarmandlar, Marg‘ilon ipakchiligi va mashhur Rishton ko‘k kulolchilik san’ati beshigi.</p>
+                        <div class="card-actions">
+                            <button class="btn btn-outline-dark btn-detail" data-city-id="fargona" data-i18n="btn_details">Batafsil</button>
+                            <button class="btn btn-gold btn-book-city" data-city="Fargona" data-i18n="btn_book">Bron</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7. Qo‘qon -->
+                <div class="destination-card">
+                    <div class="card-img">
+                        <img src="./qoqon.jpg" alt="">
+                        <img src="images/qoqon.jpg" alt="Qo'qon" onerror="handleFallbackImg(this, 'Qo‘qon')">
+                        <span class="price-tag" data-i18n="price_kokand">$135 dan</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="city_kokand_title">Qo‘qon</h3>
+                        <p data-i18n="city_kokand_desc">Muhtasham Xudoyorxon O‘rdasi, tarixiy madrasalar va boy adabiy-madaniy meros shahri.</p>
+                        <div class="card-actions">
+                            <button class="btn btn-outline-dark btn-detail" data-city-id="qoqon" data-i18n="btn_details">Batafsil</button>
+                            <button class="btn btn-gold btn-book-city" data-city="Qoqon" data-i18n="btn_book">Bron</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 8. Termiz -->
+                <div class="destination-card">
+                    <div class="card-img">
+                        <img src="./termiz.jpg" alt="">
+                        <img src="images/termiz.jpg" alt="Termiz" onerror="handleFallbackImg(this, 'Termiz')">
+                        <span class="price-tag" data-i18n="price_termez">$190 dan</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="city_termez_title">Termiz</h3>
+                        <p data-i18n="city_termez_desc">Fayoztepa va Qoratepa qadimiy yodgorliklari hamda Sulton Saodat majmuasiga boy janubiy darvoza.</p>
+                        <div class="card-actions">
+                            <button class="btn btn-outline-dark btn-detail" data-city-id="termiz" data-i18n="btn_details">Batafsil</button>
+                            <button class="btn btn-gold btn-book-city" data-city="Termiz" data-i18n="btn_book">Bron</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MASHHUR SAYYOHLIK JOYLARI ==================== -->
+    <section class="section landmarks bg-light" id="landmarks">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="land_tag">Tarixiy Meros</span>
+                <h2 data-i18n="land_title">Mashhur Sayyohlik Joylari</h2>
+                <p data-i18n="land_subtitle">O‘zbekistonning eng sara va diqqatga sazovor 8 ta me’moriy durdonasi.</p>
+            </div>
+
+            <div class="landmarks-grid">
+                <div class="landmark-item">
+                    <img src="./registon.jpg" alt="Registon maydoni" onerror="handleFallbackImg(this, 'Registon maydoni')">
+                    <div class="landmark-info">
+                        <h4 data-i18n="l1_title">Registon maydoni</h4>
+                        <p data-i18n="l1_desc">Samarqandning yuragi — Ulug‘bek, Sherdor va Tillakori madrasalaridan iborat jahonga mashhur ansambl.</p>
+                    </div>
+                </div>
+                <div class="landmark-item">
+                    <img src="./shohizinda.jpg" alt="Shohi Zinda" onerror="handleFallbackImg(this, 'Shohi Zinda')">
+                    <div class="landmark-info">
+                        <h4 data-i18n="l2_title">Shohi Zinda</h4>
+                        <p data-i18n="l2_desc">Samarqanddagi moviy va firuza rangdagi sirlangan koshinlar bilan bezatilgan maqbaralar majmuasi.</p>
+                    </div>
+                </div>
+                <div class="landmark-item">
+                    <img src="./ark.jpg" alt="Ark qal’asi" onerror="handleFallbackImg(this, 'Ark qal’asi')">
+                    <div class="landmark-info">
+                        <h4 data-i18n="l3_title">Ark qal’asi</h4>
+                        <p data-i18n="l3_desc">Buxoro amirlarining qadimiy qarorgohi va asrlar davomida shahar markazi bo‘lgan ulug‘vor qo‘rg‘on.</p>
+                    </div>
+                </div>
+                <div class="landmark-item">
+                    <img src="./minori kalon.jpg" alt="Minorai Kalon" onerror="handleFallbackImg(this, 'Minorai Kalon')">
+                    <div class="landmark-info">
+                        <h4 data-i18n="l4_title">Minorai Kalon</h4>
+                        <p data-i18n="l4_desc">1127-yilda Arslonxon tomonidan bunyod etilgan, balandligi 46,5 metrli Buxoro ramzi.</p>
+                    </div>
+                </div>
+                <div class="landmark-item">
+                    <img src="./ichan .jpg" alt="Ichan qal’a" onerror="handleFallbackImg(this, 'Ichan qal’a')">
+                    <div class="landmark-info">
+                        <h4 data-i18n="l5_title">Ichan qal’a</h4>
+                        <p data-i18n="l5_desc">Xivaning baland paxsa devorlar bilan o‘ralgan, YUNESKO ro‘yxatidagi ichki qadimiy shahri.</p>
+                    </div>
+                </div>
+                <div class="landmark-item">
+                    <img src="./temur.jpg" alt="Amir Temur xiyoboni" onerror="handleFallbackImg(this, 'Amir Temur xiyoboni')">
+                    <div class="landmark-info">
+                        <h4 data-i18n="l6_title">Amir Temur xiyoboni</h4>
+                        <p data-i18n="l6_desc">Toshkent markazidagi go‘zal xiyobon va Sohibqiron Amir Temurning muhtasham haykali.</p>
+                    </div>
+                </div>
+                <div class="landmark-item">
+                    <img src="./chorminor.jpg" alt="Chor Minor" onerror="handleFallbackImg(this, 'Chor Minor')">
+                    <div class="landmark-info">
+                        <h4 data-i18n="l7_title">Chor Minor</h4>
+                        <p data-i18n="l7_desc">Buxorodagi to‘rtta moviy gumbazli minora ko‘rinishiga ega o‘ziga xos me’moriy obida.</p>
+                    </div>
+                </div>
+                <div class="landmark-item">
+                    <img src="./hazratiimom.jpg" alt="Hazrati Imom majmuasi" onerror="handleFallbackImg(this, 'Hazrati Imom')">
+                    <div class="landmark-info">
+                        <h4 data-i18n="l8_title">Hazrati Imom majmuasi</h4>
+                        <p data-i18n="l8_desc">Toshkentning qadimiy diniy-ma’rifiy markazi va muqaddas Usmon Mus’hafi saqlanadigan maskan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GALEREYA ==================== -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="gal_tag">Fotolavhalar</span>
+                <h2 data-i18n="gal_title">O‘zbekiston Sayohat Galereyasi</h2>
+                <p data-i18n="gal_subtitle">Mamlakatimizning go‘zal manzaralari va tarixiy obidalari fotolavhalarda.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-caption="Bibixonim masjidi — Samarqand" data-full="images/gal-bibixonim.jpg">
+                    <img src="./bibixonim.jpg" alt="Bibixonim masjidi" onerror="handleFallbackImg(this, 'Bibixonim masjidi')">
+                    <span class="gallery-label" data-i18n="g1_lbl">Bibixonim masjidi, Samarqand</span>
+                </div>
+                <div class="gallery-item" data-caption="Ismoil Somoniy maqbarasi — Buxoro" data-full="images/gal-ismoil.jpg">
+                    <img src="./isoil samoni.jpg" alt="Ismoil Somoniy maqbarasi" onerror="handleFallbackImg(this, 'Ismoil Somoniy maqbarasi')">
+                    <span class="gallery-label" data-i18n="g2_lbl">Ismoil Somoniy maqbarasi, Buxoro</span>
+                </div>
+                <div class="gallery-item" data-caption="Islom Xo‘ja minorasi — Xiva" data-full="images/gal-islamkhoja.jpg">
+                    <img src="./xoja.jpg" alt="Islom Xo'ja minorasi" onerror="handleFallbackImg(this, 'Islom Xo‘ja minorasi')">
+                    <span class="gallery-label" data-i18n="g3_lbl">Islom Xo‘ja minorasi, Xiva</span>
+                </div>
+                <div class="gallery-item" data-caption="Chorvoq suv ombori va Chimyon tog‘lari" data-full="images/gal-charvak.jpg">
+                    <img src="./ombor.jpg" alt="Chorvoq suv ombori" onerror="handleFallbackImg(this, 'Chorvoq suv ombori')">
+                    <span class="gallery-label" data-i18n="g4_lbl">Chorvoq suv ombori, Toshkent vil.</span>
+                </div>
+                <div class="gallery-item" data-caption="Chorsu bozori moviy gumbazi — Toshkent" data-full="images/gal-chorsu.jpg">
+                    <img src="./chorsu.jpg" alt="Chorsu bozori" onerror="handleFallbackImg(this, 'Chorsu bozori')">
+                    <span class="gallery-label" data-i18n="g5_lbl">Chorsu bozori, Toshkent</span>
+                </div>
+                <div class="gallery-item" data-caption="Ulug‘bek madrasasi — Samarqand" data-full="images/gal-ulugbek.jpg">
+                    <img src="./ulugbek.jpg" alt="Ulug'bek madrasasi" onerror="handleFallbackImg(this, 'Ulug‘bek madrasasi')">
+                    <span class="gallery-label" data-i18n="g6_lbl">Ulug‘bek madrasasi, Samarqand</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BIZ HAQIMIZDA ==================== -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-img">
+                    <img src="./tilla qori.jpg" alt="Tillakori madrasasi hovlisi" onerror="handleFallbackImg(this, 'UZBEKISTAN TRAVEL')">
+                </div>
+                <div class="about-text">
+                    <span class="section-tag" data-i18n="about_tag">Kompaniya haqida</span>
+                    <h2 data-i18n="about_title">Biz bilan sayohatingiz unutilmas bo‘ladi</h2>
+                    <p data-i18n="about_desc"><strong>UZBEKISTAN TRAVEL</strong> — mahalliy va xorijiy sayyohlar uchun eng yuqori darajadagi turistik xizmatlarni taqdim etuvchi professional turoperator. Biz sizga shinam mehmonxonalar, tezkor transport, tajribali gidlar va boy madaniy dasturlarni taklif qilamiz.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <div>
+                                <h4 data-i18n="feat1_title">Xavfsiz va Ishonchli</h4>
+                                <p data-i18n="feat1_desc">Barcha sayohat paketlari rasmiy litsenziya va sug‘urta bilan kafolatlangan.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fa-solid fa-headset"></i>
+                            <div>
+                                <h4 data-i18n="feat2_title">24/7 Qo‘llab-quvvatlash</h4>
+                                <p data-i18n="feat2_desc">Sayohat davomida mutaxassislarimiz doimo aloqada bo‘ladi.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SAYOHAT BUYURTMA QILISH (BOOKING) ==================== -->
+    <section class="section booking" id="booking">
+        <div class="container">
+            <div class="booking-wrapper">
+                <div class="booking-content">
+                    <span class="section-tag text-gold" data-i18n="book_tag">Onlayn Buyurtma</span>
+                    <h2 data-i18n="book_title">Orzuingizdagi sayohatni hoziroq bron qiling</h2>
+                    <p data-i18n="book_desc">Formani to‘ldiring va operatorimiz 15 daqiqa ichida siz bilan bog‘lanib barcha tafsilotlarni kelishib oladi.</p>
+                </div>
+                <div class="booking-form-card">
+                    <form id="bookingForm" novalidate>
+                        <div class="form-group">
+                            <label for="fullName" data-i18n="form_name">Ism va familiya *</label>
+                            <input type="text" id="fullName" placeholder="Ismingizni kiriting" data-i18n-ph="ph_name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" data-i18n="form_phone">Telefon raqami *</label>
+                            <input type="tel" id="phone" placeholder="+998 90 123 45 67" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cityName" data-i18n="form_city">Qaysi shaharga sayohat qilmoqchisiz? *</label>
+                            <select id="cityName" required>
+                                <option value="" data-i18n="form_select_default">-- Shaharni tanlang --</option>
+                                <option value="Samarqand">Samarqand</option>
+                                <option value="Buxoro">Buxoro</option>
+                                <option value="Xiva">Xiva</option>
+                                <option value="Toshkent">Toshkent</option>
+                                <option value="Shahrisabz">Shahrisabz</option>
+                                <option value="Fargona">Farg‘ona</option>
+                                <option value="Qoqon">Qo‘qon</option>
+                                <option value="Termiz">Termiz</option>
+                            </select>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="travelDate" data-i18n="form_date">Sayohat sanasi *</label>
+                                <input type="date" id="travelDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="guestsCount" data-i18n="form_guests">Necha kishi boradi? *</label>
+                                <input type="number" id="guestsCount" min="1" max="50" value="2" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-gold w-100" data-i18n="form_submit">Buyurtma berish</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ALOQA ==================== -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="contact_tag">Bog‘lanish</span>
+                <h2 data-i18n="contact_title">Biz Bilan Aloqaga Chiqing</h2>
+                <p data-i18n="contact_subtitle">Savollaringiz bormi? Bizga yozing yoki qo‘ng‘iroq qiling.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-box">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4 data-i18n="c_phone_title">Telefon raqam</h4>
+                            <p>+998 71 200-88-99</p>
+                        </div>
+                    </div>
+                    <div class="contact-box">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h4 data-i18n="c_email_title">Elektron pochta</h4>
+                            <p>info@uzbekistantravel.uz</p>
+                        </div>
+                    </div>
+                    <div class="contact-box">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4 data-i18n="c_addr_title">Manzil</h4>
+                            <p data-i18n="c_addr_val">Toshkent sh., Amir Temur shoh ko‘chasi, 107-uy</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-map-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="contactSenderName" placeholder="Ismingiz" data-i18n-ph="ph_name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="contactSenderInfo" placeholder="Email yoki telefon raqami" data-i18n-ph="ph_contact" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="contactSenderMsg" rows="4" placeholder="Xabaringiz..." data-i18n-ph="ph_msg" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-dark w-100" data-i18n="c_submit">Xabar yuborish</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#home" class="logo footer-logo">
+                        <i class="fa-solid fa-earth-asia"></i>
+                        <span>UZBEKISTAN <strong>TRAVEL</strong></span>
+                    </a>
+                    <p data-i18n="footer_desc">O‘zbekiston bo‘ylab eng sara va unutilmas sayohatlar tashkilotchisi.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer_links_title">Tezkor havolalar</h4>
+                    <ul>
+                        <li><a href="#home" data-i18n="nav_home">Bosh sahifa</a></li>
+                        <li><a href="#destinations" data-i18n="nav_destinations">Yo‘nalishlar</a></li>
+                        <li><a href="#landmarks" data-i18n="nav_landmarks">Mashhur joylar</a></li>
+                        <li><a href="#gallery" data-i18n="nav_gallery">Galereya</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer_cities_title">Yo‘nalishlar</h4>
+                    <ul>
+                        <li><a href="#destinations">Samarqand</a></li>
+                        <li><a href="#destinations">Buxoro</a></li>
+                        <li><a href="#destinations">Xiva</a></li>
+                        <li><a href="#destinations">Toshkent</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer_social_title">Ijtimoiy tarmoqlar</h4>
+                    <div class="social-links">
+                        <a href="https://t.me" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer_rights">&copy; 2026 UZBEKISTAN TRAVEL. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== SHAHAR BATAFSIL MODALI ==================== -->
+    <div class="modal" id="cityDetailModal">
+        <div class="modal-content city-detail-box">
+            <button class="modal-close-x" id="closeCityDetailBtn">&times;</button>
+            <img id="detailCityImg" src="" alt="">
+            <div class="city-detail-body">
+                <div class="detail-top">
+                    <h3 id="detailCityTitle"></h3>
+                    <span class="detail-price" id="detailCityPrice"></span>
+                </div>
+                <p id="detailCityDesc"></p>
+                <div class="detail-places">
+                    <strong data-i18n="modal_monuments">Asosiy obidalar:</strong>
+                    <span id="detailCityPlaces"></span>
+                </div>
+                <button class="btn btn-gold w-100" id="detailBookNowBtn" data-i18n="modal_book_btn">Ushbu shaharga buyurtma berish</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== LIGHTBOX MODAL (GALEREYA) ==================== -->
+    <div class="lightbox" id="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <div class="lightbox-inner">
+            <img id="lightboxImg" src="" alt="Kattalashtirilgan rasm">
+            <p id="lightboxCaption"></p>
+        </div>
+    </div>
+
+    <!-- ==================== SUCCESS MODAL ==================== -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <i class="fa-solid fa-circle-check"></i>
+            <h3 id="successTitle" data-i18n="success_title">Buyurtmangiz qabul qilindi!</h3>
+            <p id="successText" data-i18n="success_desc">Rahmat! Operatorimiz tez orada siz bilan bog‘lanadi.</p>
+            <button class="btn btn-gold w-100" id="closeModalBtn" data-i18n="modal_ok">Tushunarli</button>
+        </div>
+    </div>
+
+    <!-- JavaScript Fayli -->
+    <script src="./index.js"></script>
+</body>
+</html>
